@@ -1,4 +1,4 @@
-# Coliving.co — Practice Landing Page
+# Coliving.co — " Practice Landing Page "
 
 A simple learning project: a single-page landing layout built with HTML and CSS. This repo includes the source files and image assets plus a screenshot of the final landing page.
 
